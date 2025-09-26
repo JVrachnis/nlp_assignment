@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "nlp_assignment"
+version = "0.1.0"
+description = "A project for natural language processing"
+authors = ["p16016@unipi.gr", "john.al.vra@gmail.com"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.13.7"
+numpy = "*"
+pandas = "*"
+scikit-learn = "*"
+torch = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

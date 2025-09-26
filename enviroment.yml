@@ -1,0 +1,13 @@
+name: nlp_assignment
+channels:
+  - defaults
+dependencies:
+  - python=3.13.7
+  - numpy
+  - pandas
+  - scikit-learn
+  - pytorch
+  - jupyterlab
+  - pip
+  - pip:
+      - poetry
